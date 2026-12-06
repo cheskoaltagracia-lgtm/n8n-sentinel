@@ -1,0 +1,45 @@
+{
+  "name": "n8n-sentinel",
+  "version": "0.1.0",
+  "description": "Follows untrusted input through n8n workflows: finds where a stranger's text can reach a shell command, a SQL query, a URL or an AI agent with tools. Plus hardcoded secrets and open webhooks. Zero dependencies, offline.",
+  "keywords": [
+    "n8n",
+    "security",
+    "static-analysis",
+    "taint-analysis",
+    "prompt-injection",
+    "ai-agents",
+    "webhook",
+    "secrets",
+    "sarif",
+    "linter"
+  ],
+  "license": "MIT",
+  "author": "Frank Cardona",
+  "homepage": "https://github.com/cheskoaltagracia-lgtm/n8n-sentinel#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cheskoaltagracia-lgtm/n8n-sentinel.git"
+  },
+  "bugs": {
+    "url": "https://github.com/cheskoaltagracia-lgtm/n8n-sentinel/issues"
+  },
+  "main": "src/index.js",
+  "bin": {
+    "n8n-sentinel": "bin/n8n-sentinel.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "examples/",
+    "README.md",
+    "README.es.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/sentinel.test.js"
+  }
+}
